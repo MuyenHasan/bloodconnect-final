@@ -4,6 +4,8 @@ A responsive front-end prototype for a blood donor and blood request platform. I
 
 > **Project status:** front-end prototype. All donors, requests and statistics are sample data written into the pages. There is no backend or database yet, so searching, submitting a request and saving a profile only show messages and do not store or send anything.
 
+Live demo: https://muyenhasan.github.io/bloodconnect-final/
+
 ## Pages
 | Page | Purpose |
 |---|---|
